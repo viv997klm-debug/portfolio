@@ -1,0 +1,1 @@
+Place your profile photo, CV PDF and approved campaign screenshots in this folder.\n
